@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnologías Emergentes y Disruptivas</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent: #e74c3c;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+            --success: #2ecc71;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            border-bottom: 5px solid var(--accent);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        section {
+            background: white;
+            margin: 2rem 0;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        h2 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--light);
+        }
+        
+        h3 {
+            color: var(--secondary);
+            margin: 1.5rem 0 1rem;
+        }
+        
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .tech-card {
+            background: var(--light);
+            border-radius: 8px;
+            padding: 1.5rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 4px solid var(--secondary);
+        }
+        
+        .tech-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .tech-card h4 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+        
+        .selected-tech {
+            background-color: #e8f4fc;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-left: 4px solid var(--accent);
+        }
+        
+        .tech-detail {
+            margin-bottom: 2rem;
+        }
+        
+        ul {
+            padding-left: 1.5rem;
+            margin: 1rem 0;
+        }
+        
+        li {
+            margin-bottom: 0.5rem;
+        }
+        
+        footer {
+            background-color: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .tech-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            section {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Tecnologías Emergentes y Disruptivas</h1>
+            <p>Explorando el futuro de la innovación tecnológica y su impacto en nuestra sociedad</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <section id="section1">
+            <h2>Sección 1: Investigación de Tecnologías Emergentes</h2>
+            <p>A continuación se presenta una investigación sobre diversas tecnologías emergentes y disruptivas que están transformando nuestro mundo:</p>
+            
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h4>Internet de las Cosas (IoT)</h4>
+                    <p>Conectividad entre objetos cotidianos a internet, permitiendo recopilar y compartir datos para crear entornos inteligentes.</p>
+                </div>
+                
+                <div class="tech-card">
+                    <h4>Inteligencia Artificial</h4>
+                    <p>Desarrollo de sistemas capaces de realizar tareas que normalmente requieren inteligencia humana, como el aprendizaje y la resolución de problemas.</p>
+                </div>
+                
+                <div class="tech-card">
+                    <h4>Crowdsourcing</h4>
+                    <p>Obtención de servicios, ideas o contenido mediante contribuciones de una gran comunidad, especialmente en línea.</p>
+                </div>
+                
+                <div class="tech-card">
+                    <h4>Voice to Text</h4>
+                    <p>Reconocimiento y conversión de voz humana a texto digital, impulsando el crecimiento de asistentes virtuales.</p>
+                </div>
+                
+                <div class="tech-card">
+                    <h4>Geolocation</h4>
+                    <p>Tecnologías para identificar la ubicación geográfica de personas u objetos, utilizadas en drones, seguridad y control ciudadano.</p>
+                </div>
+                
+                <div class="tech-card">
+                    <h4>Impresión 3D</h4>
+                    <p>Fabricación de objetos tridimensionales mediante la adición sucesiva de material, democratizando la producción.</p>
+                </div>
+                
+                <div class="tech-card">
+                    <h4>Blockchain</h4>
+                    <p>Base de datos distribuida e inmutable que registra transacciones de forma segura y transparente.</p>
+                </div>
+                
+                <div class="tech-card">
+                    <h4>Bases de Conocimiento</h4>
+                    <p>Sistemas que organizan y gestionan información especializada, creando "Googles privados" para organizaciones.</p>
+                </div>
+                
+                <div class="tech-card">
+                    <h4>Robótica</h4>
+                    <p>Desarrollo de robots físicos para diversas aplicaciones, desde exoesqueletos hasta manufactura automatizada.</p>
+                </div>
+                
+                <div class="tech-card">
+                    <h4>Tecnologías Visuales</h4>
+                    <p>Realidad virtual, aumentada, hologramas y visualización 3D que transforman nuestra interacción con el mundo digital.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="section2">
+            <h2>Sección 2: Tecnologías Seleccionadas</h2>
+            <p>De la investigación anterior, he seleccionado las siguientes tres tecnologías que más me han interesado:</p>
+            
+            <div class="selected-tech">
+                <h3>Tecnologías seleccionadas:</h3>
+                <ul>
+                    <li>Inteligencia Artificial</li>
+                    <li>Blockchain</li>
+                    <li>Voice to Text</li>
+                </ul>
+            </div>
+            
+            <div class="tech-detail">
+                <h3>1. Inteligencia Artificial</h3>
+                
+                <h4>¿En qué consiste la tecnología?</h4>
+                <p>La Inteligencia Artificial (IA) es un campo de la informática que se centra en crear sistemas capaces de realizar tareas que normalmente requieren inteligencia humana. Esto incluye aprendizaje, razonamiento, resolución de problemas, percepción y comprensión del lenguaje.</p>
+                
+                <h4>¿Cuáles son las características más importantes?</h4>
+                <ul>
+                    <li><strong>Aprendizaje automático:</strong> Capacidad de mejorar el rendimiento mediante la experiencia.</li>
+                    <li><strong>Procesamiento del lenguaje natural:</strong> Comprensión e interpretación del lenguaje humano.</li>
+                    <li><strong>Visión por computadora:</strong> Capacidad de interpretar y comprender información visual.</li>
+                    <li><strong>Toma de decisiones:</strong> Capacidad de analizar datos y tomar decisiones basadas en ellos.</li>
+                    <li><strong>Automatización:</strong> Capacidad de realizar tareas sin intervención humana constante.</li>
+                </ul>
+                
+                <h4>De acuerdo a su medio ambiente, ¿cómo se puede utilizar esta tecnología?</h4>
+                <p>En mi entorno, la IA podría implementarse para:</p>
+                <ul>
+                    <li>Optimización de procesos educativos mediante sistemas de tutoría inteligente</li>
+                    <li>Automatización de tareas administrativas repetitivas</li>
+                    <li>Desarrollo de asistentes virtuales personalizados para estudiantes</li>
+                    <li>Análisis predictivo para identificar tendencias en el rendimiento académico</li>
+                    <li>Sistemas de recomendación de contenidos educativos</li>
+                </ul>
+                
+                <h4>¿Qué recursos necesita para desarrollar un proyecto propio con estas tecnologías?</h4>
+                <ul>
+                    <li>Conocimientos en programación (Python, R)</li>
+                    <li>Frameworks de IA como TensorFlow, PyTorch o Scikit-learn</li>
+                    <li>Acceso a conjuntos de datos relevantes para entrenamiento</li>
+                    <li>Capacidad de cómputo (puede comenzar con GPUs básicas o servicios en la nube)</li>
+                    <li>Conocimientos en matemáticas y estadística</li>
+                    <li>Plataforma de desarrollo (Jupyter Notebook, Google Colab, etc.)</li>
+                </ul>
+            </div>
+            
+            <div class="tech-detail">
+                <h3>2. Blockchain</h3>
+                
+                <h4>¿En qué consiste la tecnología?</h4>
+                <p>Blockchain es una base de datos distribuida e inmutable que registra transacciones de forma segura y transparente. Consiste en una cadena de bloques donde cada bloque contiene un conjunto de transacciones validadas y está vinculado criptográficamente al bloque anterior.</p>
+                
+                <h4>¿Cuáles son las características más importantes?</h4>
+                <ul>
+                    <li><strong>Descentralización:</strong> No existe una autoridad central que controle la red.</li>
+                    <li><strong>Inmutabilidad:</strong> Los datos una vez registrados no pueden ser alterados.</li>
+                    <li><strong>Transparencia:</strong> Todas las transacciones son visibles para los participantes.</li>
+                    <li><strong>Seguridad:</strong> Uso de criptografía para proteger las transacciones.</li>
+                    <li><strong>Consenso:</strong> Mecanismos que aseguran la validez de las transacciones.</li>
+                </ul>
+                
+                <h4>De acuerdo a su medio ambiente, ¿cómo se puede utilizar esta tecnología?</h4>
+                <p>En mi entorno, blockchain podría implementarse para:</p>
+                <ul>
+                    <li>Gestión de certificados y títulos académicos verificables</li>
+                    <li>Sistemas de votación seguros para elecciones estudiantiles</li>
+                    <li>Registro inmutable de propiedad intelectual y trabajos académicos</li>
+                    <li>Gestión transparente de fondos y recursos institucionales</li>
+                    <li>Creación de sistemas de reputación académica</li>
+                </ul>
+                
+                <h4>¿Qué recursos necesita para desarrollar un proyecto propio con estas tecnologías?</h4>
+                <ul>
+                    <li>Conocimientos en criptografía y estructuras de datos</li>
+                    <li>Lenguajes de programación como Solidity (para Ethereum), Go o JavaScript</li>
+                    <li>Plataformas de desarrollo blockchain como Ethereum, Hyperledger o EOS</li>
+                    <li>Entornos de desarrollo como Remix, Truffle o Hardhat</li>
+                    <li>Nodos de prueba para desarrollo (Ganache, testnets)</li>
+                    <li>Conocimientos sobre contratos inteligentes y mecanismos de consenso</li>
+                </ul>
+            </div>
+            
+            <div class="tech-detail">
+                <h3>3. Voice to Text</h3>
+                
+                <h4>¿En qué consiste la tecnología?</h4>
+                <p>Voice to Text (voz a texto) es una tecnología de reconocimiento de voz que convierte el lenguaje hablado en texto digital. Utiliza algoritmos de procesamiento de lenguaje natural y aprendizaje automático para transcribir con precisión la voz humana.</p>
+                
+                <h4>¿Cuáles son las características más importantes?</h4>
+                <ul>
+                    <li><strong>Reconocimiento automático de voz (ASR):</strong> Capacidad de identificar palabras en el habla.</li>
+                    <li><strong>Procesamiento de lenguaje natural (NLP):</strong> Comprensión del contexto y significado.</li>
+                    <li><strong>Adaptación al usuario:</strong> Mejora con el uso al adaptarse al acento y patrones de habla.</li>
+                    <li><strong>Procesamiento en tiempo real:</strong> Capacidad de transcribir mientras se habla.</li>
+                    <li><strong>Multilenguaje:</strong> Soporte para diferentes idiomas y dialectos.</li>
+                </ul>
+                
+                <h4>De acuerdo a su medio ambiente, ¿cómo se puede utilizar esta tecnología?</h4>
+                <p>En mi entorno, Voice to Text podría implementarse para:</p>
+                <ul>
+                    <li>Transcripción automática de clases y conferencias</li>
+                    <li>Asistentes de estudio que conviertan apuntes hablados en texto</li>
+                    <li>Sistemas de accesibilidad para personas con discapacidades</li>
+                    <li>Control por voz de aplicaciones educativas</li>
+                    <li>Creación de contenido escrito a partir de ideas expresadas verbalmente</li>
+                </ul>
+                
+                <h4>¿Qué recursos necesita para desarrollar un proyecto propio con estas tecnologías?</h4>
+                <ul>
+                    <li>Conocimientos en procesamiento de señales de audio</li>
+                    <li>APIs de reconocimiento de voz (Google Speech-to-Text, Azure Speech, etc.)</li>
+                    <li>Lenguajes de programación como Python con bibliotecas específicas (SpeechRecognition)</li>
+                    <li>Conjuntos de datos de audio para entrenamiento de modelos personalizados</li>
+                    <li>Micrófonos de calidad para capturar audio claro</li>
+                    <li>Conocimientos en machine learning y procesamiento de lenguaje natural</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>Actividad: Tecnologías Emergentes y Disruptivas</p>
+            <p>GFPI-F-135 V01 - Evidencia de conocimiento</p>
+        </div>
+    </footer>
+</body>
+</html>
